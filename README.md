@@ -1,6 +1,6 @@
-# Morse Studio (Streamlit)
+# Morse Studio
 
-A deployable Python Streamlit web app that converts plain text to Morse code and decodes Morse back into text.
+A Streamlit web app that converts plain text to Morse code and decodes Morse back into text.
 
 ## Features
 - Text to Morse conversion
@@ -51,11 +51,5 @@ Output:
 ```
 HELLO WORLD
 ```
-
-## Deploy to Streamlit Community Cloud
-1. Push this project to a GitHub repository.
-2. Go to Streamlit Community Cloud and create a new app.
-3. Select your repository and set main file path to `app.py`.
-4. Deploy.
 
 The platform installs dependencies from `requirements.txt` automatically.
